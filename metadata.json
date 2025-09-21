@@ -1,0 +1,5 @@
+{
+  "name": "AI Product Placement",
+  "description": "An application that uses AI to place products on a model while guaranteeing to preserve the model's original face, identity, and clothing. Upload a model and a product to generate four different versions of the model wearing or holding the product.",
+  "requestFramePermissions": []
+}
